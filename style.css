@@ -1,0 +1,374 @@
+
+/* BASIC SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9eaf5;
+    text-align: center;
+    padding: 25px;
+}
+
+/* HIDE APP */
+
+.hidden {
+    display: none !important;
+}
+
+/* LOGIN PAGE */
+
+.login-page {
+    min-height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px #00000012;
+    text-align: left;
+}
+
+.login-card > h1 {
+    text-align: center;
+    color: #5542c7;
+    margin-bottom: 8px;
+}
+
+.login-tagline {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.login-card h2 {
+    color: #25234a;
+    margin-bottom: 10px;
+}
+
+.login-card > p:not(.login-tagline) {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.login-card label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.login-card input:focus {
+    border-color: #5542c7;
+}
+
+.login-submit {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    background: #5542c7;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-submit:hover {
+    background: #392b99;
+}
+
+#loginMessage {
+    margin-top: 15px;
+    text-align: center;
+    color: #b42318;
+    font-size: 14px;
+}
+
+/* MAIN HEADING */
+
+.main-title {
+    color: #25234a;
+    margin-bottom: 8px;
+}
+
+.tagline {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* ROTATION BUTTON */
+
+.controls {
+    margin-bottom: 25px;
+}
+
+#rotateBtn {
+    background: #5542c7;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#orientationText {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* PHONE FRAME */
+
+.phone {
+    width: 320px;
+    height: 600px;
+    background: #171717;
+    border: 10px solid #171717;
+    border-radius: 35px;
+    padding: 5px;
+    margin: auto;
+
+    transition: width 0.6s ease,
+                height 0.6s ease;
+}
+
+.phone.landscape {
+    width: 650px;
+    height: 350px;
+}
+
+/* SCREEN */
+
+.screen {
+    width: 100%;
+    height: 100%;
+    background: #f5f6fa;
+    border-radius: 24px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    text-align: left;
+}
+
+/* HEADER */
+
+.app-header {
+    background: #171b3b;
+    color: white;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.app-header h2 {
+    color: #a99aff;
+}
+
+.profile-btn {
+    background: white;
+    color: #5542c7;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* NAVIGATION */
+
+.navigation {
+    display: flex;
+    justify-content: space-around;
+    padding: 13px 5px;
+    background: white;
+}
+
+.navigation a {
+    color: #333;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* HERO */
+
+.hero {
+    background: linear-gradient(120deg, #171b3b, #5141a5);
+    color: white;
+    padding: 35px 18px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.explore-btn {
+    display: inline-block;
+    background: white;
+    color: #5141a5;
+    padding: 11px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* CLUBS */
+
+.clubs-section {
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.clubs-section h2 {
+    color: #25234a;
+    margin-bottom: 18px;
+}
+
+#search {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.club-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+}
+
+.club-card {
+    background: white;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000012;
+}
+
+.club-card h3 {
+    color: #5542c7;
+    margin-bottom: 10px;
+}
+
+.club-card p {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+.club-card button {
+    background: #5542c7;
+    color: white;
+    padding: 9px 17px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* EVENTS */
+
+.events {
+    background: white;
+    padding: 25px 15px;
+}
+
+.events h2,
+.about h2 {
+    color: #5542c7;
+    margin-bottom: 15px;
+}
+
+.event-card {
+    background: #f0edff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+/* ABOUT */
+
+.about {
+    padding: 25px 18px;
+    text-align: center;
+    background: #f5f6fa;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+
+footer {
+    background: #171b3b;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 13px;
+}
+
+/* LANDSCAPE */
+
+.phone.landscape .club-container {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.phone.landscape .hero {
+    padding: 20px;
+}
+
+.phone.landscape .hero h1 {
+    font-size: 22px;
+}
+
+/* LOGOUT */
+
+.logout-btn {
+    margin-top: 25px;
+    background: #d83c57;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .phone.landscape {
+        width: 95vw;
+        height: 350px;
+    }
+
+    .login-card {
+        padding: 25px;
+    }
+}
